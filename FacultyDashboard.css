@@ -1,0 +1,256 @@
+.cancel-button {
+  background-color: #ff4757 !important;
+  color: white !important;
+}
+.cancel-button:hover {
+  background-color: #e84118 !important;
+}
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+}
+
+/* ===== Layout ===== */
+.faculty-dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 220px;
+  background: #2f3542;
+  color: white;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ffa502;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background: #57606f;
+}
+
+/* Logout Button */
+.logout {
+  width: 100%;
+  margin-top: 30px;
+  padding: 10px;
+  border: none;
+  background: #e84118;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.logout:hover { background: #c23616; }
+
+/* ===== Main Content ===== */
+.main-content {
+  flex: 1;
+  padding: 25px 40px;
+  background: #f5f6fa;
+  overflow-y: auto;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+  background: linear-gradient(135deg, #ffa502, #ff7f50);
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  color: white;
+}
+
+.dashboard-header h1 { font-size: 26px; color: white; margin: 0; }
+.dashboard-header p { font-size: 16px; color: #f1f2f6; margin-top: 6px; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Tab Section ===== */
+.tab-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Add Student Form (NEW STYLES) ===== */
+.add-student-form {
+  background: #1e293b;  /* Dark background */
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  align-items: flex-start;
+  max-width: 350px;
+}
+
+.add-student-form input,
+.add-student-form select {
+  background: black;      /* ✅ Input background black */
+  color: white;           /* ✅ Text white */
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-student-form input::placeholder {
+  color: #bbb;  /* Light gray placeholder */
+}
+
+.add-student-form input:focus,
+.add-student-form select:focus {
+  border: 1px solid #ffa502;
+  outline: none;
+  box-shadow: 0 0 5px #ffa502;
+}
+
+.add-button {
+  background-color: #2ed573;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.add-button:hover { background-color: #20bf6b; }
+
+/* ===== Tables ===== */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.info-table th,
+.info-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.info-table th {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.info-table img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffa502;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Buttons ===== */
+.edit-button, .delete-button, .update {
+  padding: 8px 14px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.edit-button { background-color: #1e90ff; color: white; }
+.edit-button:hover { background-color: #0b78e3; }
+
+.delete-button { background-color: #ff4757; color: white; }
+.delete-button:hover { background-color: #e84118; }
+
+.update { background-color: #ffa502; color: white; }
+.update:hover { background-color: #e0a800; }
+
+.tab-section {
+  padding: 2rem;
+}
+
+.tab-section h2 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.card-container {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 300px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card strong {
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.card p {
+  margin: 0.5rem 0;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .faculty-dashboard { flex-direction: column; }
+  .sidebar { width: 100%; display: flex; justify-content: space-around; flex-wrap: wrap; }
+  .main-content { padding: 15px 20px; }
+  .card-container { flex-direction: column; }
+  .info-table th, .info-table td { font-size: 12px; }
+}

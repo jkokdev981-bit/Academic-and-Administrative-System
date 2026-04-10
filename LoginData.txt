@@ -1,0 +1,11 @@
+//student
+username: Nilesh@301104
+password: Nilesh@2004
+
+//faculty
+username: aman_30  / ayush_01
+password: Nilesh@2004   / 123456
+
+//admin
+username: 
+password: 
